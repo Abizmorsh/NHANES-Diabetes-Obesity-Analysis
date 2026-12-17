@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the project and its underlying data source."
+title: "NHANES Diabetes and Obesity Analysis"
+type: software
+authors:
+  - family-names: Garuba
+    given-names: Moshood A.
+repository-code: "https://github.com/Abizmorsh/NHANES-Diabetes-Obesity-Analysis"
+keywords:
+  - biostatistics
+  - logistic regression
+  - NHANES
+  - categorical data analysis

@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+*.log
+*.sas7bdat
+*.lst
+*.xlsx
+.Rhistory
+.RData
+.Rproj.user/

@@ -1,0 +1,12 @@
+model,predictor,n,odds_ratio,ci_lower,ci_upper,p_value
+available_crude,Obesity,497,3.045,1.713,5.412,0.0001
+matched_crude,Obesity,454,2.779,1.545,5.000,0.0006
+adjusted,Obesity,454,2.928,1.533,5.593,0.0011
+adjusted,Age per year,454,1.058,1.035,1.081,<0.0001
+adjusted,Male vs female,454,1.176,0.614,2.253,0.6249
+adjusted,Education 9th-11th grade,454,0.883,0.214,3.647,0.8634
+adjusted,Education high school,454,2.158,0.586,7.949,0.2477
+adjusted,Education some college,454,1.328,0.359,4.915,0.6710
+adjusted,Education college graduate,454,1.005,0.256,3.951,0.9944
+adjusted,Physical inactivity,454,2.338,1.156,4.727,0.0181
+adjusted,Low income,454,1.682,0.864,3.275,0.1260
